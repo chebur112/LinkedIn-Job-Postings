@@ -1,0 +1,60 @@
+# pandas
+# seaborn depends on pandas and matplotlib
+# numpy
+# matplotlib
+
+pandas==1. *
+numpy==1. *
+seaborn==0.13.
+matplotlib==3. *
+# Linked: numpy, pandas, matplotlib, seaborn
+
+pandas==1. results for numpy 1. results but seaborn results matplotlib 3. results
+
+pandas
+numpy
+seaborn
+matplotlib==3. *
+# pandas: pandas==1. *
+# numpy: numpy==1. *
+# seaborn: seaborn==0.13.
+# matplotlib: matplotlib==3. *
+pandas==1. *
+numpy==1. *
+seaborn==0.13.
+matplotlib==3. *
+# results for pandas: pandas==1. results for numpy: numpy==1. results for seaborn: seaborn==0.13. results for matplotlib: matplotlib==3. *
+# pandas==1. * (pandas)
+# numpy==1. * (numpy)
+# seaborn==0.p. (seaborn)
+# matplotlib==3. * (matplotlib)
+# pandas==1. * (pandas==1. results for numpy==1. results for seaborn==0.13. results for matplotlib==3. results for pandas==1. results for numpy==1. results for seaborn==0.13. results for matplotlib==3. *
+# pandas==1. * (pandas==1. results for numpy==1. results for seaborn==0.13. results for matplotlib==3. *
+# pandas==1. *
+# numpy==1. *
+# seaborn==0.13.
+# matplotlib==3. *
+# pandas==1. *
+# numpy==1. *
+# seaborn==0.13.
+# matplotlib==3. *
+# pandas==1. *
+# numpy==1. *
+# seaborn==0.13.
+# matplotlib==3. *
+# The pandas seaborn numpy matplotlib are all the imports from main.ipynb.
+# pandas==1. *
+# numpy==1. *
+# seaborn==0.13.
+# matplotlib==3. *
+# It done.
+
+pandas
+numpy
+seaborn
+matplotlib==3. *
+
+pandas==1. *
+numpy==1. *
+seaborn==0.13.
+matplotlib==3. *
